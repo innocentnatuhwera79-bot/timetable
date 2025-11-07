@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Timetable & Exam Countdown</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>📅 Timetable & Exam Countdown</h1>
+
+  <!-- Timetable Section -->
+  <section>
+    <h2>Class Timetable</h2>
+    <form id="classForm">
+      <input type="text" id="course" placeholder="Course Name" required>
+      <select id="day" required>
+        <option value="">Select Day</option>
+        <option>Monday</option>
+        <option>Tuesday</option>
+        <option>Wednesday</option>
+        <option>Thursday</option>
+        <option>Friday</option>
+      </select>
+      <input type="time" id="time" required>
+      <button type="submit">Add Class</button>
+    </form>
+
+    <!-- Timetable Grid -->
+    <table id="timetable">
+      <thead>
+        <tr>
+          <th>Time</th>
+          <th>Monday</th>
+          <th>Tuesday</th>
+          <th>Wednesday</th>
+          <th>Thursday</th>
+          <th>Friday</th>
+        </tr>
+      </thead>
+      <tbody id="timetableBody">
+        <!-- Rows will be generated dynamically -->
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Exam Section -->
+  <section>
+    <h2>Exam Countdown</h2>
+    <form id="examForm">
+      <input type="text" id="exam" placeholder="Exam Name" required>
+      <input type="date" id="examDate" required>
+      <button type="submit">Add Exam</button>
+    </form>
+    <ul id="examList"></ul>
+  </section>
+ <script src="script.js"></script>
+  
+</body>
+</html>
